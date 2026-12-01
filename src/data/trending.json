@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-11-24",
+  "scannedAt": "2026-12-01",
   "sites": [
     {
       "name": "Linear",
@@ -8,7 +8,7 @@
       "colors": [
         "#08090a",
         "#8a8f98",
-        "#d0d6e0"
+        "#f7f8f8"
       ],
       "mode": "dark"
     },
@@ -122,7 +122,6 @@
       "category": "Developer tools",
       "colors": [
         "#26251e",
-        "#c08532",
         "#f7f7f4"
       ],
       "mode": "light"
@@ -215,6 +214,7 @@
         "#0d1738",
         "#533afd",
         "#81b81a",
+        "#2d2564",
         "#ffffff"
       ],
       "mode": "light"
@@ -300,6 +300,17 @@
       "mode": "dark"
     },
     {
+      "name": "Gusto",
+      "url": "https://gusto.com",
+      "category": "Fintech",
+      "colors": [
+        "#1c1b1a",
+        "#1e7676",
+        "#ffffff"
+      ],
+      "mode": "light"
+    },
+    {
       "name": "Deel",
       "url": "https://www.deel.com",
       "category": "Fintech",
@@ -329,6 +340,7 @@
       "category": "Fintech",
       "colors": [
         "#281350",
+        "#ffd967",
         "#f891ff",
         "#e7f9ff"
       ],
@@ -340,7 +352,6 @@
       "category": "Fintech",
       "colors": [
         "#1a1a1a",
-        "#000000",
         "#ffffff"
       ],
       "mode": "light"
@@ -362,8 +373,7 @@
       "category": "Productivity",
       "colors": [
         "#000000",
-        "#0075de",
-        "#005bab",
+        "#2c2c2b",
         "#ffffff"
       ],
       "mode": "light"
@@ -515,17 +525,6 @@
       "mode": "light"
     },
     {
-      "name": "Canva",
-      "url": "https://www.canva.com",
-      "category": "Productivity",
-      "colors": [
-        "#0f1015",
-        "#8b3dff",
-        "#ffffff"
-      ],
-      "mode": "light"
-    },
-    {
       "name": "Framer",
       "url": "https://www.framer.com",
       "category": "Productivity",
@@ -585,13 +584,12 @@
       "url": "https://www.dropbox.com",
       "category": "Productivity",
       "colors": [
-        "#0b2c9e",
+        "#1e1919",
         "#0061fe",
-        "#0077c0",
         "#0044af",
         "#f7f5f2"
       ],
-      "mode": "dark"
+      "mode": "light"
     },
     {
       "name": "Anthropic",
@@ -600,6 +598,17 @@
       "colors": [
         "#141413",
         "#faf9f5"
+      ],
+      "mode": "light"
+    },
+    {
+      "name": "Perplexity",
+      "url": "https://www.perplexity.ai",
+      "category": "AI",
+      "colors": [
+        "#0b2833",
+        "#016a71",
+        "#fcfcf9"
       ],
       "mode": "light"
     },
@@ -821,6 +830,7 @@
       "category": "B2B SaaS",
       "colors": [
         "#000000",
+        "#0052f2",
         "#353c5f",
         "#ffffff"
       ],
@@ -890,6 +900,7 @@
       "category": "Consumer",
       "colors": [
         "#282828",
+        "#6c6c6c",
         "#ffffff"
       ],
       "mode": "light"
@@ -1036,8 +1047,9 @@
       "category": "Commerce",
       "colors": [
         "#111111",
-        "#d31b3b",
+        "#76200f",
         "#886a27",
+        "#d31b3b",
         "#ffffff"
       ],
       "mode": "light"
@@ -1049,7 +1061,7 @@
       "colors": [
         "#151515",
         "#012169",
-        "#3c619e",
+        "#516699",
         "#cb372a",
         "#ffffff"
       ],
@@ -1137,8 +1149,8 @@
       "url": "https://www.hims.com",
       "category": "Health",
       "colors": [
-        "#000000",
-        "#ffc671",
+        "#453421",
+        "#fcbb5b",
         "#8a4242",
         "#ffffff"
       ],
@@ -1182,24 +1194,26 @@
       "url": "https://www.noom.com",
       "category": "Health",
       "colors": [
-        "#191717",
-        "#1d3a44",
-        "#f6f4ee"
+        "#2d0100",
+        "#500719",
+        "#05727a",
+        "#faffc3",
+        "#fffef8"
       ],
       "mode": "light"
     }
   ],
   "previous": {
-    "scannedAt": "2026-11-16",
+    "scannedAt": "2026-11-24",
     "moods": {
-      "minimal": 0.29906542056074764,
-      "playful": 0.2336448598130841,
-      "trustworthy": 0.06542056074766354,
-      "bold": 0.2803738317757009,
-      "earthy": 0.04672897196261682,
-      "premium": 0.037383177570093455,
-      "romantic": 0.018691588785046728,
-      "calm": 0.018691588785046728
+      "minimal": 0.29523809523809524,
+      "playful": 0.21904761904761896,
+      "trustworthy": 0.06666666666666668,
+      "bold": 0.2666666666666666,
+      "earthy": 0.05714285714285715,
+      "premium": 0.04761904761904762,
+      "romantic": 0.01904761904761905,
+      "calm": 0.028571428571428574
     }
   }
 }
