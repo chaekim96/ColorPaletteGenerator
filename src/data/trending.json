@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-01",
+  "scannedAt": "2026-12-08",
   "sites": [
     {
       "name": "Linear",
@@ -74,13 +74,12 @@
       "url": "https://sentry.io",
       "category": "Developer tools",
       "colors": [
-        "#1f1633",
-        "#6a5fc1",
-        "#79628c",
-        "#fd44b0",
-        "#ffffff"
+        "#191919",
+        "#ff4bc1",
+        "#fabd01",
+        "#efefef"
       ],
-      "mode": "dark"
+      "mode": "light"
     },
     {
       "name": "Railway",
@@ -121,7 +120,7 @@
       "url": "https://cursor.com",
       "category": "Developer tools",
       "colors": [
-        "#26251e",
+        "#0a0a0a",
         "#f7f7f4"
       ],
       "mode": "light"
@@ -132,7 +131,6 @@
       "category": "Developer tools",
       "colors": [
         "#1a1522",
-        "#2a1eff",
         "#edf872",
         "#ffffff"
       ],
@@ -178,8 +176,9 @@
       "colors": [
         "#0e0704",
         "#e0531f",
-        "#ff8e64",
-        "#fff0de"
+        "#ff6c37",
+        "#ffe0c4",
+        "#cdbfad"
       ],
       "mode": "dark"
     },
@@ -211,7 +210,7 @@
       "url": "https://stripe.com",
       "category": "Fintech",
       "colors": [
-        "#0d1738",
+        "#061b31",
         "#533afd",
         "#81b81a",
         "#2d2564",
@@ -269,8 +268,8 @@
       "url": "https://monzo.com",
       "category": "Fintech",
       "colors": [
-        "#091723",
         "#000000",
+        "#091723",
         "#f2f8f3"
       ],
       "mode": "light"
@@ -300,17 +299,6 @@
       "mode": "dark"
     },
     {
-      "name": "Gusto",
-      "url": "https://gusto.com",
-      "category": "Fintech",
-      "colors": [
-        "#1c1b1a",
-        "#1e7676",
-        "#ffffff"
-      ],
-      "mode": "light"
-    },
-    {
       "name": "Deel",
       "url": "https://www.deel.com",
       "category": "Fintech",
@@ -329,7 +317,6 @@
         "#000000",
         "#ffa81d",
         "#4a0039",
-        "#eab8f2",
         "#f2eeeb"
       ],
       "mode": "light"
@@ -395,7 +382,7 @@
       "category": "Productivity",
       "colors": [
         "#000000",
-        "#fde050",
+        "#1c1c1e",
         "#fbfaf7"
       ],
       "mode": "light"
@@ -493,7 +480,7 @@
       "url": "https://slack.com",
       "category": "Productivity",
       "colors": [
-        "#000000",
+        "#181818",
         "#730394",
         "#481a54",
         "#ffffff"
@@ -584,12 +571,13 @@
       "url": "https://www.dropbox.com",
       "category": "Productivity",
       "colors": [
-        "#1e1919",
+        "#0b2c9e",
         "#0061fe",
+        "#0077c0",
         "#0044af",
         "#f7f5f2"
       ],
-      "mode": "light"
+      "mode": "dark"
     },
     {
       "name": "Anthropic",
@@ -598,17 +586,6 @@
       "colors": [
         "#141413",
         "#faf9f5"
-      ],
-      "mode": "light"
-    },
-    {
-      "name": "Perplexity",
-      "url": "https://www.perplexity.ai",
-      "category": "AI",
-      "colors": [
-        "#0b2833",
-        "#016a71",
-        "#fcfcf9"
       ],
       "mode": "light"
     },
@@ -751,9 +728,10 @@
       "url": "https://zapier.com",
       "category": "B2B SaaS",
       "colors": [
-        "#201515",
+        "#000000",
         "#ff4f00",
-        "#f8f4f0"
+        "#fda262",
+        "#fffefb"
       ],
       "mode": "light"
     },
@@ -764,7 +742,6 @@
       "colors": [
         "#000000",
         "#ffe01b",
-        "#004e56",
         "#f5f5f5"
       ],
       "mode": "light"
@@ -806,9 +783,9 @@
       "category": "B2B SaaS",
       "colors": [
         "#1d0254",
+        "#8039df",
         "#fd63fe",
         "#5f1daa",
-        "#8039df",
         "#ffffff"
       ],
       "mode": "light"
@@ -1025,7 +1002,7 @@
       "category": "Commerce",
       "colors": [
         "#000000",
-        "#0600ff",
+        "#333333",
         "#ffffff"
       ],
       "mode": "light"
@@ -1047,8 +1024,6 @@
       "category": "Commerce",
       "colors": [
         "#111111",
-        "#76200f",
-        "#886a27",
         "#d31b3b",
         "#ffffff"
       ],
@@ -1060,8 +1035,8 @@
       "category": "Commerce",
       "colors": [
         "#151515",
+        "#3c619e",
         "#012169",
-        "#516699",
         "#cb372a",
         "#ffffff"
       ],
@@ -1073,7 +1048,7 @@
       "category": "Commerce",
       "colors": [
         "#000000",
-        "#603535",
+        "#ffecbc",
         "#ffffff"
       ],
       "mode": "light"
@@ -1145,18 +1120,6 @@
       "mode": "light"
     },
     {
-      "name": "Hims & Hers",
-      "url": "https://www.hims.com",
-      "category": "Health",
-      "colors": [
-        "#453421",
-        "#fcbb5b",
-        "#8a4242",
-        "#ffffff"
-      ],
-      "mode": "light"
-    },
-    {
       "name": "Oscar Health",
       "url": "https://www.hioscar.com",
       "category": "Health",
@@ -1204,16 +1167,16 @@
     }
   ],
   "previous": {
-    "scannedAt": "2026-11-24",
+    "scannedAt": "2026-12-01",
     "moods": {
-      "minimal": 0.29523809523809524,
-      "playful": 0.21904761904761896,
-      "trustworthy": 0.06666666666666668,
-      "bold": 0.2666666666666666,
-      "earthy": 0.05714285714285715,
-      "premium": 0.04761904761904762,
-      "romantic": 0.01904761904761905,
-      "calm": 0.028571428571428574
+      "minimal": 0.3113207547169811,
+      "playful": 0.20754716981132074,
+      "trustworthy": 0.07547169811320754,
+      "bold": 0.2452830188679245,
+      "premium": 0.04716981132075471,
+      "calm": 0.03773584905660377,
+      "earthy": 0.056603773584905655,
+      "romantic": 0.018867924528301886
     }
   }
 }
