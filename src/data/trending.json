@@ -1,16 +1,16 @@
 {
-  "scannedAt": "2026-12-08",
+  "scannedAt": "2026-12-15",
   "sites": [
     {
       "name": "Linear",
       "url": "https://linear.app",
       "category": "Developer tools",
       "colors": [
+        "#2d2d2f",
         "#08090a",
-        "#8a8f98",
-        "#f7f8f8"
+        "#ffffff"
       ],
-      "mode": "dark"
+      "mode": "light"
     },
     {
       "name": "Vercel",
@@ -75,8 +75,7 @@
       "category": "Developer tools",
       "colors": [
         "#191919",
-        "#ff4bc1",
-        "#fabd01",
+        "#000000",
         "#efefef"
       ],
       "mode": "light"
@@ -153,7 +152,7 @@
       "category": "Developer tools",
       "colors": [
         "#000000",
-        "#111315",
+        "#131415",
         "#ffffff"
       ],
       "mode": "dark"
@@ -176,7 +175,7 @@
       "colors": [
         "#0e0704",
         "#e0531f",
-        "#ff6c37",
+        "#ff8e64",
         "#ffe0c4",
         "#cdbfad"
       ],
@@ -225,6 +224,8 @@
       "colors": [
         "#0c0a08",
         "#e4f222",
+        "#01a741",
+        "#395f97",
         "#ffffff"
       ],
       "mode": "light"
@@ -371,7 +372,6 @@
       "category": "Productivity",
       "colors": [
         "#000000",
-        "#95b9ac",
         "#ffffff"
       ],
       "mode": "light"
@@ -382,8 +382,8 @@
       "category": "Productivity",
       "colors": [
         "#000000",
-        "#1c1c1e",
-        "#fbfaf7"
+        "#fde050",
+        "#f0f0f0"
       ],
       "mode": "light"
     },
@@ -480,7 +480,7 @@
       "url": "https://slack.com",
       "category": "Productivity",
       "colors": [
-        "#181818",
+        "#1d1d1d",
         "#730394",
         "#481a54",
         "#ffffff"
@@ -492,10 +492,10 @@
       "url": "https://www.zoom.com",
       "category": "Productivity",
       "colors": [
-        "#00053d",
-        "#0b5cff",
+        "#00031f",
+        "#2c67ff",
+        "#9a67fb",
         "#4488ff",
-        "#1722f6",
         "#ffffff"
       ],
       "mode": "light"
@@ -707,7 +707,7 @@
       "category": "B2B SaaS",
       "colors": [
         "#1f1f1f",
-        "#ff4800",
+        "#000000",
         "#fcfcfa"
       ],
       "mode": "light"
@@ -718,7 +718,7 @@
       "category": "B2B SaaS",
       "colors": [
         "#1c1d1f",
-        "#6f7988",
+        "#717a88",
         "#fafafb"
       ],
       "mode": "light"
@@ -807,7 +807,6 @@
       "category": "B2B SaaS",
       "colors": [
         "#000000",
-        "#0052f2",
         "#353c5f",
         "#ffffff"
       ],
@@ -877,7 +876,6 @@
       "category": "Consumer",
       "colors": [
         "#282828",
-        "#6c6c6c",
         "#ffffff"
       ],
       "mode": "light"
@@ -910,11 +908,11 @@
       "url": "https://www.headspace.com",
       "category": "Consumer",
       "colors": [
-        "#000000",
+        "#2d2c2b",
         "#0061ef",
+        "#ffce00",
         "#ffa1cc",
-        "#3b197f",
-        "#ffce00"
+        "#f9f4f2"
       ],
       "mode": "light"
     },
@@ -946,9 +944,9 @@
       "url": "https://www.onepeloton.com",
       "category": "Consumer",
       "colors": [
-        "#181a1d",
         "#000000",
-        "#ffffff"
+        "#df1c2f",
+        "#f5f7f9"
       ],
       "mode": "light"
     },
@@ -1025,6 +1023,7 @@
       "colors": [
         "#111111",
         "#d31b3b",
+        "#76200f",
         "#ffffff"
       ],
       "mode": "light"
@@ -1048,7 +1047,7 @@
       "category": "Commerce",
       "colors": [
         "#000000",
-        "#ffecbc",
+        "#121212",
         "#ffffff"
       ],
       "mode": "light"
@@ -1079,6 +1078,7 @@
       "url": "https://drinkolipop.com",
       "category": "Commerce",
       "colors": [
+        "#0a3128",
         "#034638",
         "#b5f175",
         "#e0003c",
@@ -1120,17 +1120,6 @@
       "mode": "light"
     },
     {
-      "name": "Oscar Health",
-      "url": "https://www.hioscar.com",
-      "category": "Health",
-      "colors": [
-        "#1f0d05",
-        "#4f50ff",
-        "#f7f5eb"
-      ],
-      "mode": "light"
-    },
-    {
       "name": "Ro",
       "url": "https://ro.co",
       "category": "Health",
@@ -1159,7 +1148,6 @@
       "colors": [
         "#2d0100",
         "#500719",
-        "#05727a",
         "#faffc3",
         "#fffef8"
       ],
@@ -1167,16 +1155,16 @@
     }
   ],
   "previous": {
-    "scannedAt": "2026-12-01",
+    "scannedAt": "2026-12-08",
     "moods": {
-      "minimal": 0.3113207547169811,
-      "playful": 0.20754716981132074,
-      "trustworthy": 0.07547169811320754,
-      "bold": 0.2452830188679245,
-      "premium": 0.04716981132075471,
-      "calm": 0.03773584905660377,
-      "earthy": 0.056603773584905655,
-      "romantic": 0.018867924528301886
+      "minimal": 0.3300970873786407,
+      "playful": 0.203883495145631,
+      "trustworthy": 0.06796116504854367,
+      "bold": 0.25242718446601936,
+      "premium": 0.038834951456310676,
+      "earthy": 0.05825242718446601,
+      "romantic": 0.019417475728155338,
+      "calm": 0.029126213592233007
     }
   }
 }
