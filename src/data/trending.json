@@ -1,5 +1,5 @@
 {
-  "scannedAt": "2026-12-21",
+  "scannedAt": "2026-12-28",
   "sites": [
     {
       "name": "Linear",
@@ -63,6 +63,7 @@
       "colors": [
         "#0f0f10",
         "#cd8407",
+        "#b62ad9",
         "#eb9d2a",
         "#eeefe9"
       ],
@@ -210,7 +211,6 @@
         "#061b31",
         "#533afd",
         "#81b81a",
-        "#2d2564",
         "#ffffff"
       ],
       "mode": "light"
@@ -267,8 +267,8 @@
       "url": "https://monzo.com",
       "category": "Fintech",
       "colors": [
-        "#000000",
         "#091723",
+        "#000000",
         "#f2f8f3"
       ],
       "mode": "light"
@@ -296,17 +296,6 @@
         "#ffffff"
       ],
       "mode": "dark"
-    },
-    {
-      "name": "Deel",
-      "url": "https://www.deel.com",
-      "category": "Fintech",
-      "colors": [
-        "#000000",
-        "#5938b7",
-        "#fffbf4"
-      ],
-      "mode": "light"
     },
     {
       "name": "Rippling",
@@ -382,7 +371,7 @@
       "colors": [
         "#000000",
         "#fde050",
-        "#f0f0f0"
+        "#fbfaf7"
       ],
       "mode": "light"
     },
@@ -393,7 +382,6 @@
       "colors": [
         "#101214",
         "#1868db",
-        "#ffab00",
         "#ffffff"
       ],
       "mode": "light"
@@ -492,10 +480,10 @@
       "url": "https://www.zoom.com",
       "category": "Productivity",
       "colors": [
-        "#00053d",
-        "#0b5cff",
+        "#00031f",
+        "#2c67ff",
+        "#9a67fb",
         "#4488ff",
-        "#1722f6",
         "#ffffff"
       ],
       "mode": "light"
@@ -507,6 +495,17 @@
       "colors": [
         "#0c021c",
         "#c4ee87",
+        "#ffffff"
+      ],
+      "mode": "light"
+    },
+    {
+      "name": "Canva",
+      "url": "https://www.canva.com",
+      "category": "Productivity",
+      "colors": [
+        "#0f1015",
+        "#8b3dff",
         "#ffffff"
       ],
       "mode": "light"
@@ -571,13 +570,12 @@
       "url": "https://www.dropbox.com",
       "category": "Productivity",
       "colors": [
-        "#0b2c9e",
+        "#1e1919",
         "#0061fe",
-        "#0077c0",
         "#0044af",
         "#f7f5f2"
       ],
-      "mode": "dark"
+      "mode": "light"
     },
     {
       "name": "Anthropic",
@@ -586,6 +584,16 @@
       "colors": [
         "#141413",
         "#faf9f5"
+      ],
+      "mode": "light"
+    },
+    {
+      "name": "OpenAI",
+      "url": "https://openai.com",
+      "category": "AI",
+      "colors": [
+        "#000000",
+        "#ffffff"
       ],
       "mode": "light"
     },
@@ -628,7 +636,6 @@
       "category": "AI",
       "colors": [
         "#0c0c0c",
-        "#1032cf",
         "#ffffff"
       ],
       "mode": "light"
@@ -708,7 +715,7 @@
       "colors": [
         "#1f1f1f",
         "#ff4800",
-        "#ffffff"
+        "#fcfcfa"
       ],
       "mode": "light"
     },
@@ -728,9 +735,10 @@
       "url": "https://zapier.com",
       "category": "B2B SaaS",
       "colors": [
-        "#201515",
+        "#000000",
         "#ff4f00",
-        "#f8f4f0"
+        "#fda262",
+        "#fffefb"
       ],
       "mode": "light"
     },
@@ -806,7 +814,7 @@
       "category": "B2B SaaS",
       "colors": [
         "#000000",
-        "#0052f2",
+        "#1e61f0",
         "#353c5f",
         "#ffffff"
       ],
@@ -817,8 +825,8 @@
       "url": "https://mixpanel.com",
       "category": "B2B SaaS",
       "colors": [
-        "#000000",
         "#1f2023",
+        "#8f8f91",
         "#fafafa"
       ],
       "mode": "light"
@@ -875,7 +883,7 @@
       "url": "https://www.airbnb.com",
       "category": "Consumer",
       "colors": [
-        "#222222",
+        "#282828",
         "#ffffff"
       ],
       "mode": "light"
@@ -908,11 +916,11 @@
       "url": "https://www.headspace.com",
       "category": "Consumer",
       "colors": [
-        "#2d2c2b",
+        "#000000",
         "#0061ef",
-        "#ffa1cc",
         "#3b197f",
-        "#f9f4f2"
+        "#02873e",
+        "#ffa1cc"
       ],
       "mode": "light"
     },
@@ -1044,7 +1052,7 @@
       "category": "Commerce",
       "colors": [
         "#000000",
-        "#00354d",
+        "#024137",
         "#ffffff"
       ],
       "mode": "light"
@@ -1116,6 +1124,19 @@
       "mode": "light"
     },
     {
+      "name": "Hims & Hers",
+      "url": "https://www.hims.com",
+      "category": "Health",
+      "colors": [
+        "#543b13",
+        "#ffc671",
+        "#8a4242",
+        "#9a6d2a",
+        "#ffffff"
+      ],
+      "mode": "light"
+    },
+    {
       "name": "Ro",
       "url": "https://ro.co",
       "category": "Health",
@@ -1133,7 +1154,6 @@
       "colors": [
         "#2d0100",
         "#500719",
-        "#05727a",
         "#faffc3",
         "#fffef8"
       ],
@@ -1141,16 +1161,16 @@
     }
   ],
   "previous": {
-    "scannedAt": "2026-12-15",
+    "scannedAt": "2026-12-21",
     "moods": {
-      "minimal": 0.3529411764705883,
-      "playful": 0.1862745098039215,
-      "trustworthy": 0.06862745098039216,
-      "bold": 0.24509803921568615,
-      "premium": 0.058823529411764705,
-      "earthy": 0.049019607843137254,
-      "romantic": 0.0196078431372549,
-      "calm": 0.0196078431372549
+      "minimal": 0.33663366336633677,
+      "playful": 0.19801980198019806,
+      "bold": 0.2673267326732674,
+      "trustworthy": 0.05940594059405941,
+      "premium": 0.04950495049504951,
+      "earthy": 0.039603960396039604,
+      "romantic": 0.0297029702970297,
+      "calm": 0.019801980198019802
     }
   }
 }
